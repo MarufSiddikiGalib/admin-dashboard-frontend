@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* ── Light mode overrides ── */
+.light {
+  --bg-base:    #f1f5f9;
+  --bg-card:    #ffffff;
+  --bg-nav:     #ffffff;
+  --border:     rgba(0,0,0,0.07);
+  --text-pri:   #0f172a;
+  --text-sec:   #64748b;
+  --text-muted: #94a3b8;
+}
+
+.dark {
+  --bg-base:    #020617;
+  --bg-card:    #0f172a;
+  --bg-nav:     #0f172a;
+  --border:     rgba(255,255,255,0.05);
+  --text-pri:   #f1f5f9;
+  --text-sec:   #94a3b8;
+  --text-muted: #475569;
+}
